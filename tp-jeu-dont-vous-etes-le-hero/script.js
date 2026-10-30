@@ -155,11 +155,11 @@ function scenePrairie() {
     choicesDiv.innerHTML = "";
 
     // 4. On crée les nouveaux choix
-    const choix6 = document.createElement("p");
-    choix6.textContent = "Aller à gauche pour rentrer dans la tour";
-    choix6.addEventListener("click", () => {
-        // On appelle la sceneMagicien
-        sceneMagicien();
+    const choix7 = document.createElement("p");
+    choix7.textContent = "Aller à gauche pour rentrer dans la tour";
+    choix7.addEventListener("click", () => {
+        // On appelle la sceneBat
+        sceneBat();
     });
 
 }
@@ -170,6 +170,46 @@ function sceneBat() {
 
 // Fonction qui affiche la scène du magicien
 function sceneMagicien() {
+
+
+    // 1. On change l'image pour celle du Magicien
+    sceneImage.src = "img/magicien.jpg";
+    sceneImage.alt = "Image du magicien de la tour";
+
+    // 2. On met à jour le texte principal
+    storyText.innerHTML = texteMagicien;
+
+    // 3. On vide les anciens choix
+    choicesDiv.innerHTML = "";
+
+    // 4. On crée les nouveaux choix
+    const choix8 = document.createElement("p");
+    choix8.textContent = "Le vent";
+    choix8.addEventListener("click", () => {
+        // On appelle l'image et le texte texteMagicienMort
+        storyText.innerHTML = texteMagicienMort
+        sceneImage.src = "img/died.jpg"
+        sceneImage.alt = "Vous êtes mort"
+    });
+
+    const choix9 = document.createElement("p");
+    choix9.textContent = "L'ombre";
+    choix9.addEventListener("click", () => {
+        // On appelle l'image et le texte texteMagicienMort
+        storyText.innerHTML = texteMagicienMort
+        sceneImage.src = "img/died.jpg"
+        sceneImage.alt = "Vous êtes mort"
+    });
+
+    const choix10 = document.createElement("p");
+    choix10.textContent = "La lumière"
+    choix10.addEventListener("click", () => {
+        // On appelle l'image et le texte texteMagicienMort
+        storyText.innerHTML = texteMagicienLumiere
+        sceneImage.src = "img/lumière.jpg"
+        sceneImage.alt = "Vous obtenez la lumière"
+    });
+
 }
 
 function sceneGrotte() {
