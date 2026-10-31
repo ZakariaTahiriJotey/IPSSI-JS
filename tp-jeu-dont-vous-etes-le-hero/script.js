@@ -1,16 +1,16 @@
 // == Variables scènes ==
 
-let texteForet = 'Le héros poursuit un ogre monstrueux qui a enlevé la fille du forgeron. Il l\'a suivie jusque dans une forêt dense et inquiétante. Les arbres étouffent la lumière et chaque craquement de branche lui rappelle la présence de l\'ogre et le danger pour la jeune fille. Vous avancez à pas silencieux dans la forêt, vos yeux scrutant chaque ombre. L\'ogre est proche et, quelque part dans cette obscurité, la fille du forgeron est prisonnière. Devant vous, le chemin se divise : à gauche, une caverne sombre et étroite, d\'où s\'échappent des échos inquiétants. À droite, une construction en pierre ancienne, peut-être un fort ou une tour, qui semble encore habitée.';
+let texteForet = 'Le héros poursuit un ogre monstrueux qui a enlevé la fille du forgeron. Il l\'a suivi jusque dans une forêt dense et inquiétante. Les arbres étouffent la lumière et chaque craquement de branche lui rappelle la présence de l\'ogre et le danger pour la jeune fille. Vous avancez à pas silencieux dans la forêt, vos yeux scrutant chaque ombre. L\'ogre est proche et, quelque part dans cette obscurité, la fille du forgeron est prisonnière. Devant vous, le chemin se divise : à gauche, une caverne sombre et étroite, d\'où s\'échappent des échos inquiétants. À droite, une construction en pierre ancienne, peut-être un fort ou une tour, qui semble encore habitée.';
 
-let texteTour = 'Après avoir choisi le chemin à droite dans la forêt, le héros arrive devant une tour en pierre ancienne. Malgré son apparence abîmée par le temps, la tour semble habité : de la fumée s\'échappe d\'une cheminée branlante, et on entend des craquements venant de l\'intérieur. L\'air est lourd et chargé de tension. L\'ogre pourrait s\'y trouver, et la fille du forgeron être retenue à l\'intérieur ou à proximité. Vous vous tenez devant la tour. Ses murs sont couverts de lierre, et certaines pierres semblent prêtes à tomber. Pourtant, des signes de vie sont présents : une lumière vacille à travers une fenêtre fissurée et de petits bruits proviennent de l\'intérieur. Devant vous, le chemin se divise à nouveau.';
+let texteTour = 'Après avoir choisi le chemin à droite dans la forêt, le héros arrive devant une tour en pierre ancienne. Malgré son apparence abîmée par le temps, la tour semble habitée : de la fumée s\'échappe d\'une cheminée branlante, et on entend des craquements venant de l\'intérieur. L\'air est lourd et chargé de tension. L\'ogre pourrait s\'y trouver, et la fille du forgeron être retenue à l\'intérieur ou à proximité. Vous vous tenez devant la tour. Ses murs sont couverts de lierre, et certaines pierres semblent prêtes à tomber. Pourtant, des signes de vie sont présents : une lumière vacille à travers une fenêtre fissurée et de petits bruits proviennent de l\'intérieur. Devant vous, le chemin se divise à nouveau.';
 
-let texteTourFinie = 'Je n\'ai plus rien à faire ici. Je ferais mieux de retourner en arrière ou d\'avancer vers la clairrière';
+let texteTourFinie = 'Je n\'ai plus rien à faire ici. Je ferais mieux de retourner en arrière ou d\'avancer vers la clairière.';
 
 let textePrairie = 'Après avoir quitté la tour, le héros s\'avance dans une clairière lugubre. Au bout, un lac noir reflète à peine les arbres environnants. Plus il s\'approche, plus l\'obscurité devient oppressante. Vous avancez dans la clairière. Un lac noir se dessine devant vous, et l\'air devient glacial. Soudain, le noir total vous engloutit. Une force invisible vous attire vers le lac…';
 
-let textePrairieLumiere = 'Une épée scintillante surgit du lac, et une femme fantomatique apparaît, vous poussant doucement vers l\'arme. Votre cœur bat à tout rompre, et vous sentez la présence menaçante derrière vous. Au dernier moment, vous réussissez à vous écarter de la femme fantomatique, utilisant un mouvement rapide et précis. La femme s\'empale sur l\'épée à votre place, disparaissant dans un cri silencieux. Vous récupérez l\'épée et l\'ajoutez à votre inventaire, tremblant mais vivant. Sur la droite, vous appercevez une vieille batisse en bois !';
+let textePrairieLumiere = 'Une épée scintillante surgit du lac, et une femme fantomatique apparaît, vous poussant doucement vers l\'arme. Votre cœur bat à tout rompre, et vous sentez la présence menaçante derrière vous. Au dernier moment, vous réussissez à vous écarter de la femme fantomatique, utilisant un mouvement rapide et précis. La femme s\'empale sur l\'épée à votre place, disparaissant dans un cri silencieux. Vous récupérez l\'épée et l\'ajoutez à votre inventaire, tremblant mais vivant. Sur la droite, vous apercevez une vieille bâtisse en bois !';
 
-let textePrairieFinie = 'Je n\'ai plus rien à faire ici. Je ferais mieux d\'aller voir la batisse ou de retourner en arrière !';
+let textePrairieFinie = 'Je n\'ai plus rien à faire ici. Je ferais mieux d\'aller voir la bâtisse ou de retourner en arrière !';
 
 let textePrairieMort = 'Le noir total l\'engloutit. Le héros meurt mystérieusement, sans jamais savoir ce qui l\'a frappé.';
 
@@ -34,7 +34,7 @@ let texteGrotteLumiere = 'La caverne s\'illumine grâce à l\'objet lumineux. Vo
 
 let texteGrotteMort = 'L\'obscurité totale vous empêche de voir quoi que ce soit. Vous avancez, mais votre pied heurte un trou rempli de pics en bois que vous ne pouviez pas voir. Vous tombez et êtes mortellement blessé, vous êtes mort !';
 
-let texteOgre = 'Le héros arrive dans une grande salle humide et sombre, éclairée par le feu de la marmite bouillante. La fille du forgeron est enfermée dans une cage en bois au fond de la salle. L\'ogre, énorme et menaçant, s\'active autour de sa marmite, certainement pour y préparer un repas macabre. Alors que vous entrez dans la pièce, l\'ogre vous voit Il se redresse, massue à la main, et pousse un grondement guttural. "Ah… un invité imprévu ! Vous allez rejoindre votre amie ici !" Il s\'avance vers vous, sa massue prête à frapper. La tension est à son comble…';
+let texteOgre = 'Le héros arrive dans une grande salle humide et sombre, éclairée par le feu de la marmite bouillante. La fille du forgeron est enfermée dans une cage en bois au fond de la salle. L\'ogre, énorme et menaçant, s\'active autour de sa marmite, certainement pour y préparer un repas macabre. Alors que vous entrez dans la pièce, l\'ogre vous voit. Il se redresse, massue à la main, et pousse un grondement guttural. "Ah… un invité imprévu ! Vous allez rejoindre votre amie ici !" Il s\'avance vers vous, sa massue prête à frapper. La tension est à son comble…';
 
 let texteOgreVaincu = 'Le héros attaque avec son épée. L\'ogre tente de l\'éviter et lui assène un coup de massue. Grâce au bouclier, le héros bloque le coup puissant. Profitant de l\'ouverture, il contre-attaque et transperce le cœur de l\'ogre avec son épée. L\'ogre s\'effondre, vaincu. Le héros libère la fille du forgeron de sa cage. Elle est saine et sauve, et l\'aventure se termine triomphalement.';
 
@@ -45,23 +45,58 @@ let texteOgreSansBouclier = 'Le héros frappe de toutes ses forces avec son ép�
 // == Variables globales ==
 
 let inventory = [];
+let timer;
 
 // == Fonctions globales ==
 
+// Fonction qui recommence le jeu depuis le début
+function nouvellePartie() {
+
+    // Annule le setTimeout en cours (sinon il s'exécute dans la nouvelle partie)
+    clearTimeout(timer);
+    // Vide l'inventaire (tableau + images)
+    inventory = [];
+    inventoryDiv.innerHTML = "";
+    // Retour à la forêt
+    sceneForet();
+}
+
 // Fonction qui affiche la scène de la mort
-function mort() {
+function mort(texte) {
 
     // Met à jour l'image
-
+    sceneImage.src = "img/died.jpg";
+    sceneImage.alt = "Vous êtes mort";
     // Met à jour le texte
-
+    storyText.innerHTML = texte;
     // Vide les anciens choix
-    
+    choicesDiv.innerHTML = "";
+    // Ajoute un retry (bonus)
+    const choixRetry = document.createElement("p");
+    choixRetry.textContent = "Réessayer";
+    choixRetry.addEventListener("click", () => {
+        nouvellePartie();
+    });
+    choicesDiv.appendChild(choixRetry);
 }
 
 // Fonction de gestion des images dans l'inventaire
 
 function inventoryImg(item) {
+
+    // Pour ne pas avoir deux fois le même objet
+    if (inventory.includes(item)) {
+        return;
+    }
+
+    // On ajoute l'objet au tableau
+    inventory.push(item);
+
+    // On ajoute l'image dans la zone
+    const img = document.createElement("img");
+    img.src = `img/${item}.png`;
+    img.alt = item;
+    inventoryDiv.appendChild(img);
 }
 
 // == Fonctions scènes ==
@@ -71,7 +106,7 @@ function sceneForet() {
 
     // 1. On change l'image pour celle de la forêt
     sceneImage.src = "img/foret.jpg";
-    sceneImage.alt = "Image de la fôret";
+    sceneImage.alt = "Image de la forêt";
 
     // 2. On met à jour le texte principal
     storyText.innerHTML = texteForet;
@@ -103,8 +138,8 @@ function sceneForet() {
 function sceneTour() {
 
     // 1. On change l'image pour celle de la Tour
-    sceneImage.src = "img/tour.jpg"
-    sceneImage.alt = "Image de la Tour en ruine"
+    sceneImage.src = "img/tour.jpg";
+    sceneImage.alt = "Image de la Tour en ruine";
 
     // 2. On met à jour le texte principal
     storyText.innerHTML = texteTour;
@@ -128,11 +163,11 @@ function sceneTour() {
     });
 
     const choix5 = document.createElement("p");
-    choix5.textContent = "Retourner vers la fôret";
+    choix5.textContent = "Retourner vers la forêt";
     choix5.addEventListener("click", () => {
         // On appelle la sceneForet
         sceneForet();
-    })
+    });
 
     // 5. Ajouter les choix à la page
     choicesDiv.appendChild(choix3);
@@ -142,7 +177,7 @@ function sceneTour() {
 }
 
 // Fonction qui affiche la scène de la prairie
-function scenePrairie() { 
+function scenePrairie() {
 
     // 1. On change l'image pour celle de la Prairie
     sceneImage.src = "img/prairie.jpg";
@@ -154,23 +189,135 @@ function scenePrairie() {
     // 3. On vide les anciens choix
     choicesDiv.innerHTML = "";
 
-    // 4. On crée les nouveaux choix
-    const choix7 = document.createElement("p");
-    choix7.textContent = "Aller à gauche pour rentrer dans la tour";
-    choix7.addEventListener("click", () => {
-        // On appelle la sceneBat
-        sceneBat();
-    });
+    // Empeche le joueur de refaire l'enigme
+    if (inventory.includes("bouclier")) {
+        storyText.innerHTML = textePrairieFinie;
+        choicesDiv.innerHTML = "";
 
+        const choixBat = document.createElement("p");
+        choixBat.textContent = "Aller voir la bâtisse";
+        choixBat.addEventListener("click", () => {
+            sceneBat();
+        });
+        const choixRevenirTour = document.createElement("p");
+        choixRevenirTour.textContent = "Revenir à la tour";
+        choixRevenirTour.addEventListener("click", () => {
+            sceneTour();
+        });
+        choicesDiv.appendChild(choixBat);
+        choicesDiv.appendChild(choixRevenirTour);
+
+        return;
+    }
+
+    // 4. On vérifie si le joueur à la lumière
+    timer = setTimeout(() => {
+        if (inventory.includes("lumiere")) {
+            storyText.innerHTML = textePrairieLumiere;
+            inventoryImg("epee");
+            const choixBat = document.createElement("p");
+            choixBat.textContent = "Aller voir le bâtiment";
+            choixBat.addEventListener("click", () => {
+                sceneBat();
+            });
+            const choixRevenirTour = document.createElement("p");
+            choixRevenirTour.textContent = "Revenir en arrière";
+            choixRevenirTour.addEventListener("click", () => {
+                sceneTour();
+            });
+            choicesDiv.appendChild(choixBat);
+            choicesDiv.appendChild(choixRevenirTour);
+        } else {
+            mort(textePrairieMort);
+        }
+    }, 7000);
 }
 
 // Fonction qui affiche la scène du bâtiment
 function sceneBat() {
+
+    // 1. On change l'image pour celle du batiment
+    sceneImage.src = "img/batiment.jpg";
+    sceneImage.alt = "Image du batiment";
+
+    // 2. On met à jour le texte principal
+    storyText.innerHTML = texteBat;
+
+    // 3. On vide les anciens choix
+    choicesDiv.innerHTML = "";
+
+    // Empeche le joueur de refaire l'enigme
+    if (inventory.includes("bouclier")) {
+        storyText.innerHTML = texteBatFini;
+
+        const choixRevenirPrairie = document.createElement("p");
+        choixRevenirPrairie.textContent = "Retourner à la clairière";
+        choixRevenirPrairie.addEventListener("click", () => {
+            scenePrairie();
+        });
+        choicesDiv.appendChild(choixRevenirPrairie);
+
+        return;
+    }
+
+    // 4. On crée les nouveaux choix
+    const choix12 = document.createElement("p");
+    choix12.textContent = "Le casque";
+    choix12.addEventListener("click", () => {
+        // On appelle la fonction mort()
+        mort(texteBatMort);
+    });
+
+    const choix13 = document.createElement("p");
+    choix13.textContent = "L'épée";
+    choix13.addEventListener("click", () => {
+        // On appelle la fonction mort()
+        mort(texteBatMort);
+    });
+
+    const choix14 = document.createElement("p");
+    choix14.textContent = "Le bouclier";
+    choix14.addEventListener("click", () => {
+        // On affiche le texte texteBatBouclier et on ajoute le bouclier
+        storyText.innerHTML = texteBatBouclier;
+        sceneImage.alt = "Vous obtenez le bouclier";
+        inventoryImg("bouclier");
+        choicesDiv.innerHTML = "";
+
+        // Nouveau choix pour sortir
+        const choix15 = document.createElement("p");
+        choix15.textContent = "Sortir de la bâtisse";
+        choix15.addEventListener("click", () => {
+            // On appelle la scenePrairie
+            scenePrairie();
+        });
+        choicesDiv.appendChild(choix15);
+
+    });
+
+    // 5. Ajouter les choix à la page
+    choicesDiv.appendChild(choix12);
+    choicesDiv.appendChild(choix13);
+    choicesDiv.appendChild(choix14);
 }
 
 // Fonction qui affiche la scène du magicien
 function sceneMagicien() {
 
+    // Empeche le joueur de refaire l'enigme
+    if (inventory.includes("lumiere")) {
+        storyText.innerHTML = texteTourFinie;
+        choicesDiv.innerHTML = "";
+
+        const choixRetour = document.createElement("p");
+        choixRetour.textContent = "Prendre un autre chemin";
+        choixRetour.addEventListener("click", () => {
+            sceneTour();
+        });
+        choicesDiv.appendChild(choixRetour);
+
+        return;
+    }
 
     // 1. On change l'image pour celle du Magicien
     sceneImage.src = "img/magicien.jpg";
@@ -187,48 +334,117 @@ function sceneMagicien() {
     choix8.textContent = "Le vent";
     choix8.addEventListener("click", () => {
         // On appelle l'image et le texte texteMagicienMort
-        storyText.innerHTML = texteMagicienMort
-        sceneImage.src = "img/died.jpg"
-        sceneImage.alt = "Vous êtes mort"
+        mort(texteMagicienMort);
     });
 
     const choix9 = document.createElement("p");
     choix9.textContent = "L'ombre";
     choix9.addEventListener("click", () => {
         // On appelle l'image et le texte texteMagicienMort
-        storyText.innerHTML = texteMagicienMort
-        sceneImage.src = "img/died.jpg"
-        sceneImage.alt = "Vous êtes mort"
+        mort(texteMagicienMort);
     });
 
     const choix10 = document.createElement("p");
-    choix10.textContent = "La lumière"
+    choix10.textContent = "La lumière";
     choix10.addEventListener("click", () => {
-        // On appelle l'image et le texte texteMagicienMort
-        storyText.innerHTML = texteMagicienLumiere
-        sceneImage.src = "img/lumière.jpg"
-        sceneImage.alt = "Vous obtenez la lumière"
+        // On affiche le texte texteMagicienLumiere et on ajoute la lumière
+        storyText.innerHTML = texteMagicienLumiere;
+        sceneImage.alt = "Vous obtenez la lumière";
+        inventoryImg("lumiere");
+        choicesDiv.innerHTML = "";
+
+        // Nouveau choix pour redescendre
+        const choix11 = document.createElement("p");
+        choix11.textContent = "Redescendre de la tour";
+        choix11.addEventListener("click", () => {
+            // On appelle la sceneTour
+            sceneTour();
+        });
+        choicesDiv.appendChild(choix11);
+
     });
 
+    // 5. Ajouter les choix à la page
+    choicesDiv.appendChild(choix8);
+    choicesDiv.appendChild(choix9);
+    choicesDiv.appendChild(choix10);
 }
 
 function sceneGrotte() {
+
+    // 1. On change l'image pour celle de la grotte
+    sceneImage.src = "img/grotte.jpg";
+    sceneImage.alt = "Image de la grotte";
+
+    // 2. On met à jour le texte principal
+    storyText.innerHTML = texteGrotte;
+
+    // 3. On vide les anciens choix
+    choicesDiv.innerHTML = "";
+
+    // 4. On vérifie si le joueur à la lumiere
+    timer = setTimeout(() => {
+        if (inventory.includes("lumiere")) {
+            storyText.innerHTML = texteGrotteLumiere;
+            // 5. On crée les nouveaux choix
+            const choix16 = document.createElement("p");
+            choix16.textContent = "Continuer plus loin";
+            choix16.addEventListener("click", () => {
+                // On appelle la sceneOgre
+                sceneOgre();
+            });
+            choicesDiv.appendChild(choix16);
+        } else {
+            mort(texteGrotteMort);
+        }
+    }, 7000);
+
 }
 
 function sceneOgre() {
+
+    // 1. On change l'image pour celle de l'ogre
+    sceneImage.src = "img/ogre.jpg";
+    sceneImage.alt = "Image de l'ogre";
+
+    // 2. On met à jour le texte principal
+    storyText.innerHTML = texteOgre;
+
+    // 3. On vide les anciens choix
+    choicesDiv.innerHTML = "";
+
+    // 4. On vérifie l'état de l'inventaire
+    timer = setTimeout(() => {
+        if (!inventory.includes("epee")) {
+            mort(texteOgreSansArme);
+        } else if (!inventory.includes("bouclier")) {
+            mort(texteOgreSansBouclier);
+        } else {
+            storyText.innerHTML = texteOgreVaincu;
+            sceneImage.src = "img/victoire.jpg";
+            sceneImage.alt = "Vous avez gagné !";
+
+            // Bouton pour rejouer
+            const choixRejouer = document.createElement("p");
+            choixRejouer.textContent = "Rejouer";
+            choixRejouer.addEventListener("click", () => {
+                nouvellePartie();
+            });
+            choicesDiv.appendChild(choixRejouer);
+        }
+    }, 7000);
 }
 
 // == Éléments du dom réutilisable ==
 const sceneImage = document.querySelector("#scene-image");
 const storyText = document.querySelector("#story-text");
 const choicesDiv = document.querySelector("#choices");
+const inventoryDiv = document.querySelector("#inventory");
 
 
 // == Code ==
 
-document.addEventListener("DOMContentLoaded", () => {
-});
-
-sceneImage.addEventListener("click", (event) => {
-    sceneForet();
-})
+// Lance la partie au clic sur l'image "Start Game" (une seule fois)
+sceneImage.addEventListener("click", () => {
+    nouvellePartie();
+}, { once: true });
